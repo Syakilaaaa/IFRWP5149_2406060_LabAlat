@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="app.diagrams.net" modified="2026-12-18T08:55:00.000Z" agent="Gemini" version="24.7.17">
+  <diagram id="sia-deploy-final" name="P10 SIA Deployment Diagram Final">
+    <mxGraphModel dx="1422" dy="794" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1654" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <!-- Title -->
+        <mxCell id="title" value="P10 SIA Deployment Diagram Final v01" style="text;html=1;fontSize=16;fontStyle=1;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="40" y="20" width="500" height="30" as="geometry"/>
+        </mxCell>
+        <mxCell id="subtitle" value="Deployment diagram Sistem Informasi Akademik (SIA) dari komponen Pertemuan 9: penempatan artifact pada lingkungan implementasi" style="text;html=1;fontSize=11;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;fontColor=#444444;" vertex="1" parent="1">
+          <mxGeometry x="40" y="48" width="900" height="22" as="geometry"/>
+        </mxCell>
+
+        <!-- Node 1: Perangkat Pengguna -->
+        <mxCell id="node_user" value="&lt;&lt;device&gt;&gt;&lt;br&gt;&lt;b&gt;Perangkat Pengguna&lt;/b&gt;" style="verticalAlign=top;align=center;spacingTop=10;fontSize=12;shape=cube;size=14;direction=south;fontStyle=0;html=1;boundedLbl=1;backgroundOutline=1;darkOpacity=0.05;darkOpacity2=0.1;fillColor=#EBF2FA;strokeColor=#5B7391;" vertex="1" parent="1">
+          <mxGeometry x="40" y="130" width="320" height="440" as="geometry"/>
+        </mxCell>
+        <mxCell id="art_ui" value="&lt;&lt;artifact&gt;&gt;&lt;br&gt;Antarmuka Hasil Studi" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;darkOpacity=0.05;fillColor=#FFF8E1;strokeColor=#8C7A4A;size=14;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="105" y="210" width="210" height="80" as="geometry"/>
+        </mxCell>
+        <mxCell id="comp_ui" value="&lt;&lt;component&gt;&gt;&lt;br&gt;&lt;b&gt;Sistem Hasil Studi&lt;/b&gt;" style="html=1;dropTarget=0;whiteSpace=wrap;fillColor=#E6F4E6;strokeColor=#4A7A4C;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="105" y="360" width="210" height="70" as="geometry"/>
+        </mxCell>
+        <mxCell id="note_user" value="Artifact antarmuka ditempatkan pada perangkat pemakai. Penempatan ini keputusan desain contoh; dokumen tidak menetapkan perangkatnya." style="text;html=1;whiteSpace=wrap;fontSize=10;align=left;verticalAlign=top;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="60" y="455" width="270" height="70" as="geometry"/>
+        </mxCell>
+
+        <!-- Node 2: Server Aplikasi -->
+        <mxCell id="node_app" value="&lt;b&gt;Server Aplikasi&lt;/b&gt;" style="verticalAlign=top;align=center;spacingTop=10;fontSize=12;shape=cube;size=14;direction=south;html=1;boundedLbl=1;backgroundOutline=1;darkOpacity=0.05;darkOpacity2=0.1;fillColor=#EBF2FA;strokeColor=#5B7391;" vertex="1" parent="1">
+          <mxGeometry x="480" y="95" width="440" height="535" as="geometry"/>
+        </mxCell>
+        <mxCell id="ee_app" value="&lt;&lt;executionEnvironment&gt;&gt;&lt;br&gt;&lt;b&gt;Lingkungan Eksekusi Aplikasi&lt;/b&gt;" style="rounded=0;whiteSpace=wrap;html=1;dashed=1;dashPattern=4 3;verticalAlign=top;spacingTop=8;fillColor=#FFFFFF;strokeColor=#6E85A1;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="530" y="145" width="350" height="450" as="geometry"/>
+        </mxCell>
+        <mxCell id="art_mhs" value="&lt;&lt;artifact&gt;&gt;&lt;br&gt;Layanan Mahasiswa" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;darkOpacity=0.05;fillColor=#FFF8E1;strokeColor=#8C7A4A;size=14;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="585" y="210" width="250" height="75" as="geometry"/>
+        </mxCell>
+        <mxCell id="comp_mhs" value="&lt;&lt;component&gt;&gt;&lt;br&gt;&lt;b&gt;Pengelola Mahasiswa&lt;/b&gt;" style="html=1;dropTarget=0;whiteSpace=wrap;fillColor=#E6F4E6;strokeColor=#4A7A4C;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="585" y="315" width="250" height="58" as="geometry"/>
+        </mxCell>
+        <mxCell id="art_nilai" value="&lt;&lt;artifact&gt;&gt;&lt;br&gt;Layanan Nilai Mata Kuliah" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;darkOpacity=0.05;fillColor=#FFF8E1;strokeColor=#8C7A4A;size=14;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="585" y="405" width="250" height="75" as="geometry"/>
+        </mxCell>
+        <mxCell id="comp_nilai" value="&lt;&lt;component&gt;&gt;&lt;br&gt;&lt;b&gt;Pengelola Nilai Mata Kuliah&lt;/b&gt;" style="html=1;dropTarget=0;whiteSpace=wrap;fillColor=#E6F4E6;strokeColor=#4A7A4C;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="585" y="510" width="250" height="58" as="geometry"/>
+        </mxCell>
+
+        <!-- Node 3: Server Basis Data -->
+        <mxCell id="node_db" value="&lt;b&gt;Server Basis Data&lt;/b&gt;" style="verticalAlign=top;align=center;spacingTop=10;fontSize=12;shape=cube;size=14;direction=south;html=1;boundedLbl=1;backgroundOutline=1;darkOpacity=0.05;darkOpacity2=0.1;fillColor=#EBF2FA;strokeColor=#5B7391;" vertex="1" parent="1">
+          <mxGeometry x="1040" y="150" width="320" height="400" as="geometry"/>
+        </mxCell>
+        <mxCell id="art_db" value="&lt;&lt;artifact&gt;&gt;&lt;br&gt;Basis Data Akademik&lt;br&gt;(contoh keputusan desain)" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;darkOpacity=0.05;fillColor=#FFF8E1;strokeColor=#8C7A4A;size=14;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="1105" y="215" width="215" height="90" as="geometry"/>
+        </mxCell>
+        <mxCell id="note_db" value="Node dan artifact basis data adalah contoh keputusan desain (tidak wajib digambar). KHS bukan artifact (dokumen keluaran hasil baca) dan Kalender Akademik tetap keputusan terbuka (bukan artifact/node)." style="text;html=1;whiteSpace=wrap;fontSize=10;align=left;verticalAlign=top;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="1060" y="340" width="280" height="100" as="geometry"/>
+        </mxCell>
+
+        <!-- Manifestation arrows -->
+        <mxCell id="m_ui" value="&lt;&lt;manifest&gt;&gt;" style="endArrow=open;dashed=1;html=1;fontSize=10;align=left;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" edge="1" parent="1" source="art_ui" target="comp_ui">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="m_mhs" value="&lt;&lt;manifest&gt;&gt;" style="endArrow=open;dashed=1;html=1;fontSize=10;align=left;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" edge="1" parent="1" source="art_mhs" target="comp_mhs">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="m_nilai" value="&lt;&lt;manifest&gt;&gt;" style="endArrow=open;dashed=1;html=1;fontSize=10;align=left;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" edge="1" parent="1" source="art_nilai" target="comp_nilai">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+
+        <!-- Deploy arrows -->
+        <mxCell id="d_ui" value="&lt;&lt;deploy&gt;&gt;" style="endArrow=open;dashed=1;html=1;fontSize=10;strokeWidth=1.2;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="105" y="250" as="sourcePoint"/>
+            <mxPoint x="40" y="250" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="d_mhs" value="&lt;&lt;deploy&gt;&gt;" style="endArrow=open;dashed=1;html=1;fontSize=10;strokeWidth=1.2;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="585" y="247" as="sourcePoint"/>
+            <mxPoint x="480" y="247" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="d_nilai" value="&lt;&lt;deploy&gt;&gt;" style="endArrow=open;dashed=1;html=1;fontSize=10;strokeWidth=1.2;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="585" y="442" as="sourcePoint"/>
+            <mxPoint x="480" y="442" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="d_db" value="&lt;&lt;deploy&gt;&gt;" style="endArrow=open;dashed=1;html=1;fontSize=10;strokeWidth=1.2;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1105" y="260" as="sourcePoint"/>
+            <mxPoint x="1040" y="260" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+
+        <!-- Communication paths -->
+        <mxCell id="comm_1" value="jalur komunikasi" style="endArrow=none;html=1;strokeWidth=1.6;fontSize=11;fontStyle=1;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="360" y="350" as="sourcePoint"/>
+            <mxPoint x="480" y="350" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="comm_2" value="jalur komunikasi" style="endArrow=none;html=1;strokeWidth=1.6;fontSize=11;fontStyle=1;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="920" y="350" as="sourcePoint"/>
+            <mxPoint x="1040" y="350" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+
+        <!-- Footer Note -->
+        <mxCell id="footer_note" value="Catatan: nama node, nama artifact, dan topologi adalah keputusan desain contoh tanpa nama server, protokol, ekstensi berkas, maupun produk basis data karangan. KHS tidak digambar sebagai artifact karena merupakan dokumen keluaran hasil baca atas data Mahasiswa dan Nilai Mata Kuliah. Kalender Akademik tetap keputusan terbuka dan tidak digambar sebagai artifact maupun node." style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#B0BEC5;fontSize=10;align=left;spacingLeft=10;spacingRight=10;" vertex="1" parent="1">
+          <mxGeometry x="40" y="660" width="1320" height="55" as="geometry"/>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
